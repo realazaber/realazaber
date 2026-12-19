@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="210" viewBox="0 0 960 210">
+  <title>FilaTweaks — Theme editor for Filament PHP, in progress</title>
+  <rect width="960" height="210" rx="8" fill="#201d1b"/>
+  <g font-family="Arial, sans-serif">
+    <text x="44" y="45" font-size="24" fill="#fcd68a" font-weight="600">In progress</text>
+    <text x="40" y="117" font-size="68" fill="#fffbf5" font-weight="700" letter-spacing="-2">Fila<tspan fill="#fbbf24">Tweaks</tspan></text>
+    <text x="44" y="169" font-size="30" fill="#fffbf5">Theme editor for Filament PHP</text>
+    <g transform="translate(525 32)">
+      <text y="22" font-size="23" fill="#fffbf5" font-weight="600">Primary</text>
+      <g transform="translate(20 61)">
+        <circle r="19" fill="#fb7185"/>
+        <circle cx="54" r="19" fill="#fbbf24"/>
+        <circle cx="108" r="19" fill="#34d399"/>
+        <circle cy="54" r="19" fill="#38bdf8"/>
+        <circle cx="54" cy="54" r="19" fill="#a78bfa"/>
+        <circle cx="108" cy="54" r="19" fill="#e879f9"/>
+        <path d="M45 0l6 6 12-13" stroke="#201d1b" stroke-width="4" fill="none" stroke-linecap="round"/>
+      </g>
+    </g>
+    <g transform="translate(710 25)">
+      <rect width="210" height="160" rx="16" fill="#34302d" stroke="#59514b" stroke-width="2"/>
+      <text x="18" y="39" font-size="24" font-weight="700" fill="#fffbf5">Profile</text>
+      <rect x="142" y="17" width="50" height="28" rx="14" fill="#fbbf24"/>
+      <circle cx="178" cy="31" r="10" fill="#201d1b"/>
+      <rect x="18" y="60" width="174" height="36" rx="8" fill="#201d1b" stroke="#fbbf24" stroke-width="2"/>
+      <text x="30" y="85" font-size="21" fill="#fffbf5">Alex</text>
+      <rect x="18" y="110" width="86" height="36" rx="8" fill="#fbbf24"/>
+      <text x="61" y="135" text-anchor="middle" font-size="21" font-weight="700" fill="#201d1b">Save</text>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="210" viewBox="0 0 960 210">
+  <title>Ezscribble — Open the diagram editor</title>
+  <defs>
+    <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="10" cy="5" r="1.5" fill="#8796aa" opacity=".55"/>
+    </pattern>
+  </defs>
+  <rect x="1" y="1" width="958" height="208" rx="8" fill="#f7f9fc" stroke="#eaf0f7" stroke-width="2"/>
+  <rect x="410" y="5" width="540" height="200" rx="18" fill="url(#dots)"/>
+  <g font-family="Arial, sans-serif" fill="#14243a" font-weight="700">
+    <text x="40" y="105" font-size="68" letter-spacing="-2">Ez<tspan fill="#4f46e5">scribble</tspan></text>
+    <text x="44" y="155" font-size="30">Open diagram editor</text>
+  </g>
+  <g fill="none" stroke="#4f46e5" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M350 153l18-18m-17 0h17v17"/>
+    <path d="M548 105h56m-12-9 12 9-12 9M710 105h20q12 0 12-12V65q0-12 12-12h34m-12-9 12 9-12 9M742 93v52q0 12 12 12h34m-12-9 12 9-12 9"/>
+    <ellipse cx="498" cy="105" rx="50" ry="32" fill="white"/>
+    <path d="M610 105l50-50 50 50-50 50Z" fill="#eaf0f7"/>
+    <rect x="795" y="25" width="110" height="56" rx="7" fill="#4f46e5"/>
+    <rect x="795" y="129" width="110" height="56" rx="7" fill="white"/>
+    <path d="M836 53l10 10 19-21" stroke="white"/>
+    <path d="M840 147l20 20m0-20-20 20"/>
+  </g>
+  <g text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" fill="#14243a">
+    <text x="498" y="114" font-size="26">Start</text>
+    <text x="660" y="118" font-size="38">?</text>
+  </g>
+</svg>
