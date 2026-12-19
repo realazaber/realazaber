@@ -7,8 +7,8 @@
 ## What I’m building
 
 <p align="center">
-  <a href="https://app.ezscribble.com/"><img width="49%" src="assets/ezscribble.svg" alt="Open the Ezscribble diagram editor"></a>
-  <img width="49%" src="assets/filatweaks.svg" alt="FilaTweaks — visual theme editor for Filament PHP, in progress">
+  <a href="https://app.ezscribble.com/"><img width="49%" src="assets/ezscribble.gif" alt="Open the Ezscribble diagram editor"></a>
+  <img width="49%" src="assets/filatweaks.gif" alt="FilaTweaks — visual theme editor for Filament PHP, in progress">
 </p>
 
 <!-- Second row: replace the filenames and alt text, then uncomment.
