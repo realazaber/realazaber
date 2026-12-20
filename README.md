@@ -11,12 +11,9 @@
   <img width="49%" src="assets/filatweaks.gif" alt="FilaTweaks — visual theme editor for Filament PHP, in progress">
 </p>
 
-<!-- Second row: replace the filenames and alt text, then uncomment.
 <p align="center">
-  <img width="49%" src="assets/project-3.svg" alt="Project 3">
-  <img width="49%" src="assets/project-4.svg" alt="Project 4">
+  <a href="https://github.com/realazaber/afterinit-bench"><img width="49%" src="assets/afterinit-bench.gif" alt="AfterInit Bench — a benchmark for AI coding agents working in existing codebases"></a>
 </p>
--->
 
 ## What I work with
 
