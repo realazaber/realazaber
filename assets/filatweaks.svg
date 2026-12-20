@@ -23,7 +23,7 @@
       <rect x="142" y="17" width="50" height="28" rx="14" fill="#fbbf24"/>
       <circle cx="178" cy="31" r="10" fill="#201d1b"/>
       <rect x="18" y="60" width="174" height="36" rx="8" fill="#201d1b" stroke="#fbbf24" stroke-width="2"/>
-      <text x="30" y="85" font-size="21" fill="#fffbf5">Alex</text>
+      <text x="30" y="85" font-size="21" fill="#fffbf5">realazaber</text>
       <rect x="18" y="110" width="86" height="36" rx="8" fill="#fbbf24"/>
       <text x="61" y="135" text-anchor="middle" font-size="21" font-weight="700" fill="#201d1b">Save</text>
     </g>
